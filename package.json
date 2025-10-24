@@ -1,9 +1,12 @@
 {
-  "name": "math-mcp",
+  "name": "@iflow-mcp/math-mcp",
   "version": "0.1.1",
   "main": "build/index.js",
   "module": "src/index.ts",
   "type": "module",
+  "bin": {
+    "math-mcp": "build/index.js"
+  },
   "scripts": {
     "build": "npm run build:http",
     "build:stdio": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
